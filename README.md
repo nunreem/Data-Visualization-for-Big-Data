@@ -97,7 +97,7 @@ Data-Visualization-for-Big-Data/
 
 ### RQ1. GPT-2 reviews are positive regardless of the star rating
 
-![Mean sentiment by rating and sentiment flow in low-rated reviews](visualization/figures/paper/논문_그림1_감성정합성.png)
+![Mean sentiment by rating and sentiment flow in low-rated reviews]
 
 | Metric | GPT-2 | Human |
 |---|---|---|
@@ -110,7 +110,7 @@ Data-Visualization-for-Big-Data/
 
 ### RQ2. GPT-2 reviews use more stock phrases and talk less about actual use
 
-![Distinctive bigrams/trigrams and stock-phrase ratio](visualization/figures/textmining/figT2_표현_상투구.png)
+![Distinctive bigrams/trigrams and stock-phrase ratio]
 
 | Metric | GPT-2 | Human | Effect size r |
 |---|---|---|---|
@@ -125,7 +125,7 @@ Data-Visualization-for-Big-Data/
 
 ### RQ3. Only 4 of 11 common beliefs matched the actual differences
 
-![Human beliefs vs. actual effect sizes](visualization/figures/paper/논문_그림2_통념비교.png)
+![Human beliefs vs. actual effect sizes]
 
 - Matched (4): mentions of numbers/prices (human), mentions of drawbacks (human), exaggeration/superlatives (AI), repetition (AI)
 - Little or no difference (6): family mentions, duration of use, contractions, exclamation marks, recommendations, excessive positivity
@@ -228,8 +228,7 @@ All notebooks are designed to run on **Google Colab**. The first cell of each no
 
 Department of Data Science, Duksung Women's University
 
-- Yurim Kim (kimlim07049@duksung.ac.kr)
+- Yulim Kim (kimlim07049@duksung.ac.kr)
 - Dohyun Kim
 - Jihoon Moon
 
-For questions or suggestions about this repository, please open a GitHub Issue.
