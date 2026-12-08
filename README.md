@@ -228,7 +228,7 @@ All notebooks are designed to run on **Google Colab**. The first cell of each no
 
 Department of Data Science, Duksung Women's University
 
-- Yurim Kim (kimlim07049@duksung.ac.kr)
+- Yulim Kim (kimlim07049@duksung.ac.kr)
 - Dohyun Kim
 - Jihoon Moon
 
