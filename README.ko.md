@@ -63,7 +63,7 @@ Data-Visualization-for-Big-Data/
     │   ├── paper/                      # 논문에 실은 그림
     │   └── model/                      # 모델 비교 그림 (figM1~figM3)
     └── presentation/
-        └── 2026_추계학술대회_발표자료.pdf
+        └── 2026_한국디지털산업학회_발표자료_최종.pdf
 ```
 
 ---
@@ -201,7 +201,7 @@ Data-Visualization-for-Big-Data/
 
 ## 시각화 결과와 발표 자료
 
-- `visualization/figures/`: 노트북이 저장한 그림 원본 (600dpi PNG)
+- `visualization/figures/`: 노트북이 저장한 그림 원본 (PNG, 논문 그림 600dpi · 나머지 300dpi)
 - `visualization/presentation/`: 학회 발표 자료 PDF (10분 발표 + 5분 질의응답)
 - 그림별 설명은 [`visualization/README.ko.md`](visualization/README.ko.md) 참고
 

@@ -2,7 +2,7 @@
 
 [한국어](README.ko.md) | **English**
 
-- All figures are the original PNGs (600 dpi) saved to the results ZIPs by the notebooks in `code/`
+- All figures are the original PNGs (paper figures 600 dpi, others 300 dpi) saved to the results ZIPs by the notebooks in `code/`
 - Colors: AI (GPT-2) = pink, human = blue
 - File names and in-figure labels are in Korean; the tables below describe each figure in English
 
@@ -12,7 +12,6 @@
 |---|---|
 | `논문_그림1_감성정합성.png` | (a) Mean sentiment by star rating, (b) sentiment flow by sentence position in 1–2 star reviews |
 | `논문_그림2_통념비교.png` | 11 common human beliefs vs. actual effect sizes |
-| `논문_그림_감성구성.png` | Sentiment composition by star rating (negative / neutral / positive) |
 
 ## figures/eda/ — Exploratory data analysis (`01_gpt2_EDA`)
 
@@ -59,4 +58,4 @@
 
 | File | Contents |
 |---|---|
-| `2026_추계학술대회_발표자료.pdf` | Slides for the 2026 Fall Conference of the Korea Society of Digital Industry (10-minute talk + 5-minute Q&A) |
+| `2026_한국디지털산업학회_발표자료_최종.pdf` | Slides for the 2026 Fall Conference of the Korea Society of Digital Industry (10-minute talk + 5-minute Q&A) |

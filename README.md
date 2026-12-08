@@ -63,7 +63,7 @@ Data-Visualization-for-Big-Data/
     │   ├── paper/                      # Figures used in the paper
     │   └── model/                      # Model comparison figures (figM1–figM3)
     └── presentation/
-        └── 2026_추계학술대회_발표자료.pdf  # Conference slides
+        └── 2026_한국디지털산업학회_발표자료_최종.pdf  # Conference slides
 ```
 
 ---
@@ -97,7 +97,7 @@ Data-Visualization-for-Big-Data/
 
 ### RQ1. GPT-2 reviews are positive regardless of the star rating
 
-![Mean sentiment by rating and sentiment flow in low-rated reviews]
+![Mean sentiment by rating and sentiment flow in low-rated reviews](visualization/figures/paper/논문_그림1_감성정합성.png)
 
 | Metric | GPT-2 | Human |
 |---|---|---|
@@ -110,7 +110,7 @@ Data-Visualization-for-Big-Data/
 
 ### RQ2. GPT-2 reviews use more stock phrases and talk less about actual use
 
-![Distinctive bigrams/trigrams and stock-phrase ratio]
+![Distinctive bigrams/trigrams and stock-phrase ratio](visualization/figures/textmining/figT2_표현_상투구.png)
 
 | Metric | GPT-2 | Human | Effect size r |
 |---|---|---|---|
@@ -125,7 +125,7 @@ Data-Visualization-for-Big-Data/
 
 ### RQ3. Only 4 of 11 common beliefs matched the actual differences
 
-![Human beliefs vs. actual effect sizes]
+![Human beliefs vs. actual effect sizes](visualization/figures/paper/논문_그림2_통념비교.png)
 
 - Matched (4): mentions of numbers/prices (human), mentions of drawbacks (human), exaggeration/superlatives (AI), repetition (AI)
 - Little or no difference (6): family mentions, duration of use, contractions, exclamation marks, recommendations, excessive positivity
@@ -201,7 +201,7 @@ All notebooks are designed to run on **Google Colab**. The first cell of each no
 
 ## Figures and Presentation
 
-- `visualization/figures/`: original figures saved by the notebooks (600 dpi PNG)
+- `visualization/figures/`: original figures saved by the notebooks (PNG; paper figures 600 dpi, others 300 dpi)
 - `visualization/presentation/`: conference slides as PDF (10-minute talk + 5-minute Q&A)
 - See [`visualization/README.md`](visualization/README.md) for a description of each figure
 
@@ -228,7 +228,8 @@ All notebooks are designed to run on **Google Colab**. The first cell of each no
 
 Department of Data Science, Duksung Women's University
 
-- Yulim Kim (kimlim07049@duksung.ac.kr)
+- Yurim Kim (kimlim07049@duksung.ac.kr)
 - Dohyun Kim
 - Jihoon Moon
 
+For questions or suggestions about this repository, please open a GitHub Issue.
